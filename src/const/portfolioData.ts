@@ -5,11 +5,11 @@ import Pin from "@components/icons/Pin.astro"
 export const heroContent = {
   title: "Bienvenido.",
   paragraphs: [
-    "Soy Carlos, <strong>desarrollador web</strong>, con experiencia en <strong>diseño gráfico y artes gráficas.</strong>",
-    "Durante <strong>mi experiencia</strong> he adquirido gran <strong>interés por integrar, implementar y dar funcionalidad</strong> en entornos diigtales.",
-    "Esto me ha llevado a formarme en <strong>diseño UX/UI</strong> y <strong>desarrollo web.</strong>",
-    "He logrado <strong>fortalecer mis conocimientos</strong>, realizando proyectos y trabajando en equipo.",
-    "Sigo formándome diariamente, lo que me lleva a querer <strong>compartir mis conocimientos</strong> y recibir <em>feedback</em> de ello.",
+    "Soy Carlos, desarrollador web, con experiencia en diseño gráfico y artes gráficas.",
+    "Durante mi experiencia he adquirido gran interés por integrar, implementar y dar funcionalidad en entornos digitales.",
+    "Esto me ha llevado a formarme en diseño UX/UI y desarrollo web.",
+    "He logrado fortalecer mis conocimientos, realizando proyectos y trabajando en equipo.",
+    "Sigo formándome diariamente, lo que me lleva a querer compartir mis conocimientos y recibir <em>feedback</em> de ello.",
   ],
 }
 
